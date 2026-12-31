@@ -10,14 +10,14 @@
 
 <p align="center">
     <a href="https://best-of.org" title="Best-of-badge"><img src="http://bit.ly/3o3EHNN"></a>
-    <a href="#Contents" title="Project Count"><img src="https://img.shields.io/badge/projects-26-blue.svg?color=5ac4bf"></a>
+    <a href="#Contents" title="Project Count"><img src="https://img.shields.io/badge/projects-2-blue.svg?color=5ac4bf"></a>
     <a href="#Contribution" title="Contributions are welcome"><img src="https://img.shields.io/badge/contributions-welcome-green.svg"></a>
     <a href="https://github.com/ml-tooling/best-of-jupyter/releases" title="Best-of Updates"><img src="https://img.shields.io/github/release-date/ml-tooling/best-of-jupyter?color=green&label=updated"></a>
     <a href="https://mltooling.substack.com/subscribe" title="Subscribe to newsletter"><img src="http://bit.ly/2Md9rxM"></a>
     <a href="https://twitter.com/mltooling" title="Follow on Twitter"><img src="https://img.shields.io/twitter/follow/mltooling.svg?style=social&label=Follow"></a>
 </p>
 
-This curated list contains 26 awesome open-source projects with a total of 31K stars grouped into 13 categories. All projects are ranked by a project-quality score, which is calculated based on various metrics automatically collected from GitHub and different package managers. If you like to add or update projects, feel free to open an [issue](https://github.com/ml-tooling/best-of-jupyter/issues/new/choose), submit a [pull request](https://github.com/ml-tooling/best-of-jupyter/pulls), or directly edit the [projects.yaml](https://github.com/ml-tooling/best-of-jupyter/edit/main/projects.yaml). Contributions are very welcome!
+This curated list contains 2 awesome open-source projects with a total of 0 stars grouped into 13 categories. All projects are ranked by a project-quality score, which is calculated based on various metrics automatically collected from GitHub and different package managers. If you like to add or update projects, feel free to open an [issue](https://github.com/ml-tooling/best-of-jupyter/issues/new/choose), submit a [pull request](https://github.com/ml-tooling/best-of-jupyter/pulls), or directly edit the [projects.yaml](https://github.com/ml-tooling/best-of-jupyter/edit/main/projects.yaml). Contributions are very welcome!
 
 ---
 
@@ -31,20 +31,19 @@ This curated list contains 26 awesome open-source projects with a total of 31K s
 
 ## Contents
 
-- [Notebook Environments](#notebook-environments) _1 projects_
-- [Interactive Widgets & Visualization](#interactive-widgets--visualization) _3 projects_
-- [Jupyter Extensions](#jupyter-extensions) _3 projects_
+- [Notebook Environments](#notebook-environments) _0 projects_
+- [Interactive Widgets & Visualization](#interactive-widgets--visualization) _1 projects_
+- [Jupyter Extensions](#jupyter-extensions) _0 projects_
 - [Jupyter Magic](#jupyter-magic) _0 projects_
-- [Jupyter Kernels](#jupyter-kernels) _2 projects_
-- [Notebook Sharing & Conversion](#notebook-sharing--conversion) _5 projects_
-- [Notebook Tools](#notebook-tools) _4 projects_
+- [Jupyter Kernels](#jupyter-kernels) _0 projects_
+- [Notebook Sharing & Conversion](#notebook-sharing--conversion) _0 projects_
+- [Notebook Tools](#notebook-tools) _1 projects_
 - [JupyterLab Renderer](#jupyterlab-renderer) _0 projects_
-- [JupyterLab Themes](#jupyterlab-themes) _1 projects_
-- [JupyterLab Extensions](#jupyterlab-extensions) _6 projects_
+- [JupyterLab Themes](#jupyterlab-themes) _0 projects_
+- [JupyterLab Extensions](#jupyterlab-extensions) _0 projects_
 - [JupyterHub Authenticators](#jupyterhub-authenticators) _0 projects_
 - [JupyterHub Spawners](#jupyterhub-spawners) _0 projects_
 - [Jupyter Components](#jupyter-components) _0 projects_
-- [Others](#others) _1 projects_
 
 ## Explanation
 - 🥇🥈🥉&nbsp; Combined project-quality score
@@ -70,10 +69,6 @@ This curated list contains 26 awesome open-source projects with a total of 31K s
 
 _Development environments with support for Jupyter Notebooks._
 
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/jupyterlab/retrolab">retrolab</a></b> (🥈19 ·  ⭐ 280 · 💀) - JupyterLab distribution with a retro look and feel. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-</details>
 <br>
 
 ## Interactive Widgets & Visualization
@@ -84,11 +79,6 @@ _Extensions that provide interactive UI-widgets and visualization tools._
 
 🔗&nbsp;<b><a href="https://github.com/ml-tooling/best-of-ml-python#data-visualization">best-of-ml-python - Data Visualization</a></b>  - Python-based data visualization libraries.
 
-<details><summary>Show 2 hidden projects...</summary>
-
-- <b><a href="https://github.com/PAIR-code/facets">facets-overview</a></b> (🥇21 ·  ⭐ 7.3K · 💀) - Visualizations for machine learning datasets. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/altair-viz/altair_viewer">Altair Viewer</a></b> (🥈14 ·  ⭐ 80 · 💀) - Viewer for Altair and Vega-Lite visualizations. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-</details>
 <br>
 
 ## Jupyter Extensions
@@ -97,12 +87,6 @@ _Extensions that provide interactive UI-widgets and visualization tools._
 
 _Application plugins that extend the functionality of Jupyter itself._
 
-<details><summary>Show 3 hidden projects...</summary>
-
-- <b><a href="https://github.com/codota/jupyter-tabnine">jupyter-tabnine</a></b> (🥇15 ·  ⭐ 780 · 💀) - Autocompletion with Deep Learning on Jupyter Notebook. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/googlecolab/jupyter_http_over_ws">HTTP-over-WebSocket</a></b> (🥇15 ·  ⭐ 270 · 💀) - Jupyter support for HTTP-over-ws. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/krishnan-r/sparkmonitor">Spark Monitor</a></b> (🥇15 ·  ⭐ 170 · 💀) - Monitor Apache Spark from Jupyter Notebook. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-</details>
 <br>
 
 ## Jupyter Magic
@@ -119,18 +103,6 @@ _Extensions that provide magic commands to access convenient functionality withi
 
 _Jupyter kernels that run and introspect the user's code in a given language._
 
-<details><summary><b><a href="https://github.com/dotnet/interactive">.NET Interactive</a></b> (🥇21 ·  ⭐ 3.2K · 💤) - .NET Interactive combines the power of .NET with many.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/dotnet/interactive) (👨‍💻 140 · 🔀 450 · 📥 560 · 📋 1.8K - 31% open · ⏱️ 16.04.2026):
-
-	```
-	git clone https://github.com/dotnet/interactive
-	```
-</details>
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/scijava/scijava-jupyter-kernel">SciJava Kernel</a></b> (🥇17 ·  ⭐ 180 · 💀) - [RETIRED] Try IJava or BeakerX. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-</details>
 <br>
 
 ## Notebook Sharing & Conversion
@@ -139,14 +111,6 @@ _Jupyter kernels that run and introspect the user's code in a given language._
 
 _Tools to share, convert and simplify collaboration (e.g., via git) with notebook files._
 
-<details><summary>Show 5 hidden projects...</summary>
-
-- <b><a href="https://github.com/airbnb/knowledge-repo">Knowledge Repo</a></b> (🥇25 ·  ⭐ 5.5K · 💀) - A next-generation curated knowledge sharing platform.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/danielfrg/jupyter-flex">jupyter-flex</a></b> (🥇18 ·  ⭐ 320 · 💀) - Build dashboards using Jupyter Notebooks. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/nteract/scrapbook">scrapbook</a></b> (🥈16 ·  ⭐ 290 · 💀) - A library for recording and reading data in notebooks. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="https://github.com/SamLau95/nbinteract">nbinteract</a></b> (🥈15 ·  ⭐ 230 · 💀) - Create interactive webpages from Jupyter Notebooks. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="https://github.com/ideonate/cdsdashboards">cdsdashboards</a></b> (🥉14 ·  ⭐ 200 · 💀) - JupyterHub extension for ContainDS Dashboards. <code>❗Unlicensed</code>
-</details>
 <br>
 
 ## Notebook Tools
@@ -155,22 +119,8 @@ _Tools to share, convert and simplify collaboration (e.g., via git) with noteboo
 
 _Libraries and tools that work with or can be used within notebook files._
 
-<details><summary><b><a href="https://github.com/AnswerDotAI/nbdev">nbdev</a></b> (🥇29 ·  ⭐ 5.3K · 📈) - Create delightful software with Jupyter Notebooks. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary>Show 1 hidden projects...</summary>
 
-- [GitHub](https://github.com/AnswerDotAI/nbdev) (👨‍💻 70 · 🔀 510 · 📋 1K - 17% open · ⏱️ 24.12.2026):
-
-	```
-	git clone https://github.com/fastai/nbdev
-	```
-- [PyPi](https://pypi.org/project/nbdev) (📥 67K / month):
-	```
-	pip install nbdev
-	```
-</details>
-<details><summary>Show 3 hidden projects...</summary>
-
-- <b><a href="https://github.com/fastai/fastpages">fastpages</a></b> (🥇21 ·  ⭐ 3.5K · 💀) - An easy to use blogging platform, with enhanced support for.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/treebeardtech/nbmake-action">nbmake-action</a></b> (🥈10 ·  ⭐ 150 · 💀) - GitHub Action for testing notebooks. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 - <b><a href="https://marketplace.orbrx.io/">JupyterLab Marketplace</a></b> (🥉3) - A community-run marketplace for JupyterLab extensions with.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 </details>
 <br>
@@ -189,10 +139,6 @@ _Extensions that can render and display files of specific MIME types._
 
 _Extensions that can customize the appearance of JupyterLab._
 
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/jtpio/jupyterlab-theme-toggle">Theme Toggle</a></b> (🥈8 ·  ⭐ 11 · 💀) - JupyterLab extension to toggle the theme in the Top Bar area. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-</details>
 <br>
 
 ## JupyterLab Extensions
@@ -201,30 +147,6 @@ _Extensions that can customize the appearance of JupyterLab._
 
 _Application plugins that extend the functionality of JupyterLab itself._
 
-<details><summary><b><a href="https://github.com/aquirdTurtle/Collapsible_Headings">Collapsible Headings</a></b> (🥇13 ·  ⭐ 190) - Implements Collapsible Headers for Jupyter Lab Notebooks. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
-
-- [GitHub](https://github.com/aquirdTurtle/Collapsible_Headings) (👨‍💻 6 · 🔀 8 · 📦 3 · 📋 34 - 2% open · ⏱️ 07.09.2026):
-
-	```
-	git clone https://github.com/aquirdTurtle/Collapsible_Headings
-	```
-- [PyPi](https://pypi.org/project/aquirdturtle-collapsible-headings) (📥 480 / month):
-	```
-	pip install aquirdturtle-collapsible-headings
-	```
-- [npm](https://www.npmjs.com/package/@aquirdturtle/collapsible_headings) (📥 310 / month):
-	```
-	npm install @aquirdturtle/collapsible_headings
-	```
-</details>
-<details><summary>Show 5 hidden projects...</summary>
-
-- <b><a href="https://github.com/jupyterlab/debugger">JupyterLab Debugger</a></b> (🥇21 ·  ⭐ 550 · 💀) - A visual debugger for Jupyter notebooks, consoles,.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="https://github.com/jtpio/jupyterlab-system-monitor">JupyterLab System Monitor</a></b> (🥇20 ·  ⭐ 300 · 💀) - JupyterLab extension to display system metrics. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="https://github.com/jupyterlab/jupyterlab-data-explorer">JupyterLab Data Explorer</a></b> (🥇16 ·  ⭐ 180 · 💀) - First class datasets in JupyterLab. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="https://github.com/microsoft/gather">nbgather</a></b> (🥇13 ·  ⭐ 530 · 💀) - Spit shine for Jupyter notebooks. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/jtpio/jupyterlab-python-file">JupyterLab Python Files</a></b> (🥈12 ·  ⭐ 50 · 💀) - JupyterLab extension to create Python files. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-</details>
 <br>
 
 ## JupyterHub Authenticators
@@ -249,16 +171,6 @@ _Spawner modules that start, monitor, and stop single-user notebook servers._
 
 _Core components of the Jupyter architecture._
 
-<br>
-
-## Others
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/datapane/datapane">datapane</a></b> (🥇18 ·  ⭐ 1.4K · 💀) - Datapane reports library. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-</details>
 
 ---
 
